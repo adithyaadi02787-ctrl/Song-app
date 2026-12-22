@@ -1,0 +1,6 @@
+{
+  "name": "SONIQ",
+  "description": "Offline Android music player and interactive Data Structures & Algorithms lab demonstrating Doubly Linked Lists, Queues, Stacks, Arrays, Sorting, and BST.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
